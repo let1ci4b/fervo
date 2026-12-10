@@ -1,0 +1,16 @@
+# Exemplo de portfólio fora do Google (decidido em 10/12/2026).
+# Os robôs de prévia de link continuam liberados, para o card aparecer no WhatsApp e nas redes.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: TelegramBot
+User-agent: Slackbot
+User-agent: Discordbot
+Allow: /
+
+User-agent: *
+Disallow: /
+
+Sitemap: __URL__sitemap.xml

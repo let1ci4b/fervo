@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Render das latas (ferramenta, não vai para o site)</title>
+<style>body{margin:0;background:#888}#alvo{position:relative;width:800px;height:1000px}</style></head>
+<body><div id="alvo"></div>
+<script type="module">
+import { criarLata } from '/src/lata3d.js';
+import { SABORES } from '/src/dados.js';
+const ids = ['caju','acerola','maracuja','jabuticaba','abacaxi'];
+const rotulos = Object.fromEntries(ids.map(i => [i, `/rotulos/rotulo-${i}.webp`]));
+const cores = Object.fromEntries(SABORES.map(s => [s.id, s.cor]));
+const lata = criarLata({ rotulos, cores, preservar: true });
+lata.mover(document.getElementById('alvo'));
+window.renderizar = async (id, giro = -0.18, inclX = 0.08, inclZ = 0.03) => {
+  await lata.sabor(id);
+  Object.assign(lata.pose, { giro, inclX, inclZ });
+  lata.desenharJa();
+  return lata.canvas.toDataURL('image/png');
+};
+window.pronto = true;
+</script></body></html>
