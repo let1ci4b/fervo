@@ -557,6 +557,7 @@ strong{font-weight:800}
 .lata-topo::before{content:"";position:absolute;left:28%;right:28%;top:22%;height:30%;border:var(--borda) solid var(--tinta);border-radius:50% 50% 40% 40%}
 .lata-topo::after{content:"";position:absolute;left:43%;right:43%;top:60%;height:8%;background:var(--tinta);border-radius:3px}
 .carimbo{position:absolute;left:50%;top:50%;margin:0;padding:.2em .5em;font:900 calc(clamp(40px,5vw,72px) * var(--fs,1))/1 var(--f);font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase;color:var(--acerola);background:var(--papel);border:4px solid var(--tinta);transform:translate(-50%,-50%) rotate(-8deg);opacity:0;pointer-events:none}
+.caixa-papelao:not(.cheia) .carimbo{visibility:hidden}
 .cheia .carimbo{opacity:1}
 .caixa-barra{display:none}
 @media (max-width:1023px){
