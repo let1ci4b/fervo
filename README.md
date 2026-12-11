@@ -7,7 +7,7 @@
 
 Site de uma página para uma marca de kombucha em lata: a lata 3D troca de sabor com a rolagem, a cor sobe como líquido, as frutas entram e o mascote de cada sabor sai da lata. No fim, a pessoa monta a caixa e manda o pedido pelo WhatsApp.
 
-[Ver o site](https://fervo.pages.dev/) · [Declaração de acessibilidade](https://fervo.pages.dev/acessibilidade) · [Privacidade](https://fervo.pages.dev/privacidade)
+[Ver o site](https://fervo-85e.pages.dev/) · [Declaração de acessibilidade](https://fervo-85e.pages.dev/acessibilidade) · [Privacidade](https://fervo-85e.pages.dev/privacidade)
 
 ![Status: no ar](https://img.shields.io/badge/status-no%20ar-F6C531)
 ![WCAG 2.2 AA: axe sem violações](https://img.shields.io/badge/WCAG%202.2%20AA-axe%20sem%20viola%C3%A7%C3%B5es-1A1614)
