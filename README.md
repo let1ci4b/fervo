@@ -55,4 +55,4 @@ No Cloudflare Pages: comando de build `npm run build`, pasta de saída `dist`.
 Faixa **Alto padrão com three.js** (nível 3D). Vite 8, three.js 0.180 (lata em código: torno, rótulo, tampa e anel; sem arquivo 3D), GSAP 3.15 com ScrollTrigger. Sem Lenis e sem outra biblioteca. Peso total: cerca de 2,2 MB; o JavaScript comprimido tem cerca de 190 KB.
 
 ## Créditos
-Site, marca, mascotes e lata 3D: [Letícia Beatriz](https://portfolio-85x.pages.dev/). Fonte Archivo (Omnibus-Type, licença OFL). Frutas geradas por IA (Gemini), recortadas com rembg.
+Site, marca, mascotes e lata 3D: [Letícia Beatriz](https://leticiabeatriz.dev.br/). Fonte Archivo (Omnibus-Type, licença OFL). Frutas geradas por IA (Gemini), recortadas com rembg.
